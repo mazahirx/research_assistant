@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+/* This replaces the tailwind.config.js theme extension */
+@theme {
+  --color-primary: #3b5add;
+}
+
+body {
+  background-color: #f9fafb;
+}
