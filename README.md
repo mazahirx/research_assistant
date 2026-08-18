@@ -437,4 +437,4 @@ Building AI-powered products focused on education, research, and productivity.
 
 ⭐ If you find this project useful, consider giving it a star.
 
-Contribution are open for beginners too.
+Contributions are open for beginners too.
